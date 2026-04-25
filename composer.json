@@ -1,7 +1,7 @@
 {
     "name": "xiao/web-blog",
     "require": {
-        "phpunit/phpunit": "^7.2"
+        "phpunit/phpunit": "^12.5"
     },
     "authors": [
         {
